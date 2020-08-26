@@ -1,4 +1,3 @@
-<!-- Process control -->
 [at]: #at '```&#10;$ at&#10;```&#10;Schedule one or more commands to be executed at a specific time in the future.&#10;After specifying a future time on the command-line, the `at>` prompt appears, allowing you to specify a series of shell commands which can be terminated with Ctrl+D (EOF)&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 195'
 [atq]: #atq '```&#10;$ atq&#10;```&#10;'
 [atrm]: #atrm '```&#10;$ atrm&#10;```&#10;'

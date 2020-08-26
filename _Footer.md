@@ -18,6 +18,9 @@
 [apt]: #apt '```&#10;$ apt&#10;```&#10;'
 [ar]: Archive#ar '```&#10;$ ar&#10;```&#10;Maintain a group of files that are combined into a file archive. Used most commonly to create and update library files as used by `ld`.&#10;Robbins, Arnold. _UNIX in a Nutshell_ 4th ed (2005): 16'
 [as]: #as '```&#10;$ as&#10;```&#10;Generate an object file from each specified assembly language source file. Primarily intended to assemble the output of the GNU C compiler `gcc` for use by the linker `ld`.&#10;Robbins, Arnold. _UNIX in a Nutshell_ 4th ed (2005): 18'
+[at]: #at '```&#10;$ at&#10;```&#10;Schedule one or more commands to be executed at a specific time in the future.&#10;After specifying a future time on the command-line, the `at>` prompt appears, allowing you to specify a series of shell commands which can be terminated with Ctrl+D (EOF)&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 195'
+[atq]: #atq '```&#10;$ atq&#10;```&#10;'
+[atrm]: #atrm '```&#10;$ atrm&#10;```&#10;'
 [ausearch]: #ausearch '```&#10;$ ausearch&#10;```&#10;Display audit logs'
 [autoconf]: #autoconf '```&#10;$ autoconf&#10;```&#10;Generate a configuration script from m4 macros defined in a template file, if given, or in a configure.ac or configure.in file in the CWD. The generated script is almost invariably called "configure".&#10;Robbins, Arnold. _UNIX in a Nutshell_ 4th ed (2005): 21'
 [autoheader]: #autoheader '```&#10;$ autoheader&#10;```&#10;Generate a template file of C `#define` statements from m4 macros defined in a template file, if specified, or in configure.ac or configure.in in the CWD. The generated template file is almost invariably called config.h.in or config.hin&#10;Robbins, Arnold. _UNIX in a Nutshell_ 4th ed (2005): 22'
@@ -26,6 +29,8 @@
 [autoscan]: #autoscan '```&#10;$ autoscan&#10;```&#10;Create or maintain a preliminary configure.ac file named configure.scan based on source files in specified directory or CWD.&#10;Robbins, Arnold. _UNIX in a Nutshell_ 4th ed (2005): 21'
 [autoupdate]: #autoupdate '```&#10;$ autoupdate&#10;```&#10;Update the configure template file or configure.ac if none is specified&#10;Robbins, Arnold. _UNIX in a Nutshell_ 4th ed (2005): 21'
 [bg]:   #bg '```&#10;$ bg&#10;```&#10;Put current job or `$JOB` in the background&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 74'
+[bg]: #bg '```&#10;$ bg&#10;```&#10;Restart a suspended process in the background. Specify the number of the job according to the output of `jobs`, preceded by "%".&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 171'
+[biff]: #biff '```&#10;$ biff&#10;```&#10;Turn mail notifications on or off. With no arguments, `biff` indicates the current status&#10;Robbins, Arnold. _UNIX in a Nutshell_ 4th ed (2005): 27'
 [bind]: #bind '```&#10;$ bind&#10;```&#10;Manage the readline library; nonoption arguments have the same form as in a .inputrc file.&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 75'
 [bison]: #bison '```&#10;$ bison&#10;```&#10;Convert specified "file.y" containing a context-free grammar into tables for subsequent parsing while sending output to a new file named "file.c". Largely compatible with `yacc`, from which it derives its name.&#10;Originated as an adaptation of Bob Corbett\'s reimplementation of `yacc` which was distributed under the Berkeley license. Now maintained as a project of the FSF under a GPL license.'
 [bmon]: #bmon '```&#10;$ bmon&#10;```&#10;Terminal-based graphical bandwidth monitor'
@@ -104,6 +109,7 @@
 [ex]: #ex '```&#10;$ ex&#10;```&#10;Line-oriented text editor, a superset of `ed` and the root of `vi`.&#10;Robbins, Arnold. _UNIX in a Nutshell_ 4th ed (2005): 78'
 [exec]: #exec '```&#10;$ exec&#10;```&#10;Execute `$CMD` in place of the current process.&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 91'
 [exif]: #exif '```&#10;$ exif&#10;```&#10;View image metadata, producing columnar output'
+[exim]: #exim '```&#10;$ exim&#10;```&#10;'
 [exit]: #exit '```&#10;$ exit&#10;```&#10;Exit a shell script with status `$N`&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 92'
 [expand]: #expand '```&#10;$ expand&#10;```&#10;Convert Tabs to spaces&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 79'
 [export]: #export '```&#10;$ export&#10;```&#10;Convert `$VAR` to a global variable&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 92'
@@ -111,6 +117,7 @@
 [false]: #false '```&#10;$ false&#10;```&#10;Built-in command that exits with a false return value.&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 93'
 [fc]:   #fc '```&#10;$ fc&#10;```&#10;Display or edit commands in the history list&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 93'
 [fg]:   #fg '```&#10;$ fg&#10;```&#10;Bring `$JOB` to the foreground&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 95'
+[fg]: #fg '```&#10;$ fg $JOB&#10;```&#10;Place `$JOB` in the foreground&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 119'
 [fgrep]: #fgrep '```&#10;$ fgrep $PATTERN&#10;```&#10;Search one or more files for lines that match a literal, text-string `$PATTERN`&#10;Robbins, Arnold. _UNIX in a Nutshell_ 4th ed (2005): 82'
 [fi]:   #fi '```&#10;$ fi&#10;```&#10;Reserved word that ends an `if` statement&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 95'
 [file]: #file '```&#10;$ file&#10;```&#10;View image metadata'
@@ -168,10 +175,13 @@
 [iw]: #iw '```&#10;$ iw&#10;```&#10;Show or manipulate wireless devices and their configuration'
 [iwconfig]: #iwconfig '```&#10;$ iwconfig&#10;```&#10;Display or set information about wireless network interfaces.&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 25'
 [iwlist]: #iwlist '```&#10;$ iwlist&#10;```&#10;Get detailed wireless information about a wireless interface'
+[jobs]: #jobs '```&#10;$ jobs&#10;```&#10;List active jobs&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 119'
 [jobs]: #jobs '```&#10;$ jobs&#10;```&#10;List all running or stopped jobs, or list those specified by `$JOBS`&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 102'
 [join]: #join '```&#10;$ join $FILE $OTHER&#10;```&#10;Print a line for each pair of input lines, one each from `$FILE` and `$OTHER`, that have identical join fields.&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 80'
 [journalctl]: Kernel#journalctl '```&#10;$ journalctl&#10;```&#10;&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 219'
+[kill]: #kill '```&#10;$ kill&#10;```&#10;Send signals to processes&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 116'
 [kill]: #kill '```&#10;$ kill&#10;```&#10;Terminate each specified PID&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 103'
+[killall]: #killall '```&#10;$ killall&#10;```&#10;Stop all processes of a given name&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 96'
 [kinit]: #kinit '```&#10;$ kinit&#10;```&#10;Kerberos utility to obtain an individual ticket, which is then cached on the local system.&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 239'
 [klist]: #klist '```&#10;$ klist&#10;```&#10;Display a list of cached Kerberos tickets&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 239'
 [last]: #last '```&#10;$ last $USER&#10;```&#10;Display history of successful logins'
@@ -195,8 +205,14 @@
 [lsattr]: #lsattr '```&#10;$ lsattr&#10;```&#10;Display the attributes for a file&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 311'
 [lsb_release]: #lsb_release '```&#10;$ lsb_release&#10;```&#10;&#10;Print distribution-specific information'
 [lsmod]: Kernel#lsmod '```&#10;$ lsmod&#10;```&#10;Display kernel modules that are loaded into memory&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 11'
+[lsns]: #lsns '```&#10;$ lsns&#10;```&#10;List existing namespaces. Namespace with which PIDs can also be accessed'
 [lsof]: #lsof '```&#10;$ lsof&#10;```&#10;Display open files, open network ports, and network connections&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 303'
+[mail]: #mail '```&#10;$ mail&#10;```&#10;&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 222'
+[mailmerge]: #mailmerge '```&#10;$ mailmerge&#10;```&#10;'
+[mailq]: #mailq '```&#10;$ mailq&#10;```&#10;&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 223'
+[mailx]: #mailx '```&#10;$ mailx&#10;```&#10;'
 [make]: #make '```&#10;$ make&#10;```&#10;Utility for building and maintaining programs from source code using a makefile&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 86'
+[makemap]: #makemap '```&#10;$ makemap&#10;```&#10;Execute after making a change to the `sendmail` access database /etc/access'
 [man]: #man '```&#10;$ man&#10;```&#10;Format and display system manual pages&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 75'
 [mapfile]: #mapfile '```&#10;$ mapfile&#10;```&#10;Read STDIN into `$ARRAY`, one line per element, or `$MAPFILE` shell variable if not specified&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 105'
 [md5sum]: #md5sum '```&#10;$ md5sum&#10;```&#10;Display MD5 checksum value for a file&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 275'
@@ -207,16 +223,20 @@
 [modprobe]: Kernel#modprobe '```&#10;$ modprobe&#10;```&#10;Insert modules, like `insmod`. In fact, `modprobe` is a wrapper around `insmod` which provides additional functionality.&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 18'
 [more]: #more '```&#10;$ more&#10;```&#10;Display text one page at a time; superceded by `less`.&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 116'
 [mpstat]: #mpstat '```&#10;$ mpstat&#10;```&#10;utility for monitoring CPU performance&#10;Eckert, Jason. _Linux+ Guide to Linux Certification_. Course Technology, 2012: 635-637'
+[msmtp]: #msmtp '```&#10;$ msmtp&#10;```&#10;'
 [mtr]: #mtr '```&#10;$ mtr&#10;```&#10;Performs a `traceroute`-like operation every second&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 285'
 [mv]: #mv '```&#10;$ mv&#10;```&#10;Move or rename files and directories&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 98'
 [netcat]: #netcat '```&#10;$ netcat&#10;```&#10;Versatile utility for TCP or UDP connections&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 284'
 [netplan]: #netplan '```&#10;$ netplan&#10;```&#10;Ubuntu network configuration tool'
 [netstat]: #netstat '```&#10;$ netstat&#10;```&#10;Print network connections, routing tables, interface statistics, masquerade connections, and multi-cast memberships&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 18'
+[newaliases]: #newaliases '```&#10;$ newaliases&#10;```&#10;&#10;Eckert, Jason. _Linux+ Guide to Linux Certification_. Course Technology, 2012: 602'
+[nice]: #nice '```&#10;$ nice&#10;```&#10;Assign a nice number to a new process at start time.&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 120'
 [nl]: #nl '```&#10;$ nl&#10;```&#10;Number the lines of files, which are concatenated in the output.&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 81'
 [nmap]: #nmap '```&#10;$ nmap&#10;```&#10;Probe a system for open ports&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 280'
 [nmblookup]: #nmblookup '```&#10;$ nmblookup&#10;```&#10;Test NetBIOS name resolution&#10;Eckert, Jason. _Linux+ Guide to Linux Certification_. Course Technology, 2012: 591'
 [nmcli]: #nmcli '```&#10;$ nmcli&#10;```&#10;Configure NetworkManager&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 26'
 [nmtui]: #nmtui '```&#10;$ nmtui&#10;```&#10;Provide a text-based to configure NetworkManager.&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 27'
+[nohup]: #nohup '```&#10;$ nohup&#10;```&#10;Run a command immune to hangups, with output to a non-TTY terminal.&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 119'
 [nproc]: #nproc '```&#10;$ nproc&#10;```&#10;Display number of CPU processors or cores&#10;Olushile, Paul. _Linux 5 Performance Monitoring and Tuning_.'
 [nslookup]: #nslookup '```&#10;$ nslookup&#10;```&#10;Perform simple queries on DNS servers&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 19'
 [ntpdate]: #ntpdate '```&#10;$ ntpdate&#10;```&#10;Set the time of the local system to match a remote NTP host&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 336'
@@ -224,14 +244,25 @@
 [pacman]: #pacman '```&#10;$ pacman&#10;```&#10;'
 [passwd]: #passwd '```&#10;$ passwd $USER&#10;```&#10;Interactively set the password for `$USER`&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 325'
 [paste]: #paste '```&#10;$ paste&#10;```&#10;Paste together corresponding lines of one or more files into vertical columns, similar to but simpler than `join`.&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 83'
+[pgrep]: #pgrep '```&#10;$ pgrep&#10;```&#10;List PIDs associated with a program name, similar to `ps -e | grep`&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 304'
+[pidof]: #pidof '```&#10;$ pidof&#10;```&#10;Query system to discover the PID of any named application'
+[pine]: #pine "\"Program for Internet news and email\", popular MUA during the 1990s which has since been replaced by Alpine."
+[pine]: #pine '```&#10;$ pine&#10;```&#10;"Program for Internet news and email", popular MUA during the 1990s which has since been replaced by Alpine'
 [ping]: #ping '```&#10;$ ping&#10;```&#10;Verify a remote host can respond to a network&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 18'
 [pip]: #pip '```&#10;$ pip&#10;```&#10;'
+[pkill]: #pkill '```&#10;$ pkill&#10;```&#10;Kill a process by providing a process name, user name, or group name&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 305'
 [popd]: #popd '```&#10;$ popd&#10;```&#10;Pop the top directory off the directory stack and change to the new top directory&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 106'
+[postalias]: #postalias '```&#10;$ postalias&#10;```&#10;&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 224'
+[postfix]: #postfix '```&#10;$ postfix&#10;```&#10;'
+[postqueue]: #postqueue '```&#10;postqueue&#10;```&#10;&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 224'
 [pr]: #pr '```&#10;$ pr&#10;```&#10;Convert a text file into a paginated, columnar version, with headers and page fills&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 84'
 [printenv]: #printenv '```&#10;$ printenv&#10;```&#10;Display environment variables&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 331'
 [printf]: #printf '```&#10;$ printf&#10;```&#10;Formatted printing using escape sequences&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 107'
+[ps]: #ps '```&#10;$ ps&#10;```&#10;List processes that are running on the system&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 303'
+[pstree]: #pstree '```&#10;$ pstree&#10;```&#10;Display a hierarchical list of processes in a tree format; handy for understanding how parent/child process relationships are setup&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 110'
 [pushd]: #pushd '```&#10;$ pushd&#10;```&#10;Add `$PATH` to the directory state, or rotate it if none provided&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 108'
 [pwd]: #pwd '```&#10;$ pwd&#10;```&#10;Display current working directory on STDOUT&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 108'
+[qmail]: #qmail '```&#10;$ qmail&#10;```&#10;'
 [quota]: #quota '```&#10;$ quota&#10;```&#10;Display quota limits on user or group&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 169'
 [quotacheck]: #quotacheck '```&#10;$ quotacheck&#10;```&#10;Examine filesystems and compile quota databases&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 171'
 [quotaoff]: #quotaoff '```&#10;$ quotaoff&#10;```&#10;Disable disk quotas on one or more filesystems&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 171'
@@ -240,6 +271,7 @@
 [readarray]: #readarray '```&#10;$ readarray&#10;```&#10;Identical to `mapfile`&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 111'
 [readonly]: #readonly '```&#10;$ readonly&#10;```&#10;Prevent specified shell variables $VAR1, $VAR2 from being assigned new values, optionally assigning initial values $VAL1, $VAL2&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 111'
 [rename]: #rename '```&#10;$ rename&#10;```&#10;Rename files using regex'
+[renice]: #renice '```&#10;$ renice&#10;```&#10;Alter the nice number of a running process&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 122'
 [repquota]: #repquota '```&#10;$ repquota&#10;```&#10;Display quotas for an entire filesystem&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 101'
 [restorecon]: #restorecon '```&#10;$ restorecon&#10;```&#10;Reset default security context on a file or directory&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 207'
 [return]: #return '```&#10;$ return&#10;```&#10;Use inside a function definition, exiting with status `$N`&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 112'
@@ -257,6 +289,7 @@
 [sed]: #sed '```&#10;$ sed&#10;```&#10;"Stream editor", powerful filtering program found on nearly every Unix system.&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 128'
 [select]: #select '```&#10;$ select&#10;```&#10;&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 112'
 [semanage]: #semanage '```&#10;$ semanage&#10;```&#10;Edit security contexts for files and ports&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 206'
+[sendmail]: #sendmail '```&#10;$ sendmail&#10;```&#10;'
 [sestatus]: #sestatus '```&#10;$ sestatus&#10;```&#10;Display status of SELinux&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 205'
 [set]: #set '```&#10;$ set&#10;```&#10;Print values of all variables known to the current shell.&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 113'
 [setenforce]: #setenforce '```&#10;$ setenforce&#10;```&#10;Change SELinux mode&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 205'
@@ -286,6 +319,7 @@
 [ssh]: #ssh '```&#10;ssh&#10;```&#10;&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 266'
 [sshfs]: #sshfs '```&#10;sshfs&#10;```&#10;'
 [stat]: #stat '```&#10;$ stat&#10;```&#10;See inode information of a file&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 135'
+[strace]: #system-calls '```&#10;$ strace&#10;```&#10;debugging tool that displays a trace of all system calls made by a process&#10;Sobell, Mark. _Practical Guide to Linux_. 2017.: 418'
 [stty]: #stty '```&#10;$ stty&#10;```&#10;'
 [stty]: #stty '```&#10;stty&#10;```&#10;'
 [su]: #su '```&#10;$ su&#10;```&#10;Allow a user to shift user accounts&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 209'
@@ -305,6 +339,7 @@
 [time]: #time '```&#10;$ time&#10;```&#10;Execute `$CMD` and print the total elapsed time, user time, and system time (in seconds). Similar to external `time` command, except that this builtin version can also time other builtin commands and all commands in a pipeline.&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 124'
 [timedatectl]: #timedatectl '```&#10;$ timedatectl&#10;```&#10;Display system clock&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 71'
 [times]: #times '```&#10;$ times&#10;```&#10;Print accumulated user and system process times for the shell and the processes it has run&#10;Robbins, Arnold. _Bash Pocket Reference_. O\'Reilly: 2016.: 125'
+[top]: #top '```&#10;$ top&#10;```&#10;Display continuously updated display of processes similar to `ps`&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 112'
 [touch]: #touch '```&#10;$ touch&#10;```&#10;Used to create empty files and to update modification and access timestamps of existing files.&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 129'
 [tr]: #tr '```&#10;$ tr&#10;```&#10;Translate characters from one set to another&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 123'
 [tracepath6]: #tracepath6 '```&#10;tracepath6&#10;```&#10;&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 246'
@@ -397,8 +432,7 @@
 [Kali](Kali)
 [Mac OS X](OS-X)
 [WSL][WSL]
-[Yocto][Yocto]
-
+[Yocto][Yocto] \
 **Archive**
 [ar][ar] 
 [bzcat][bzcat] 
@@ -424,13 +458,11 @@
 [zipgrep][zipgrep] 
 [zipinfo][zipinfo] 
 [zipnote][zipnote] 
-[zipsplit][zipsplit] 
-
+[zipsplit][zipsplit]  \
 **Audio**
 [alsamixer][alsamixer] 
 [amixer][amixer] 
-[speaker-test][speaker-test] 
-
+[speaker-test][speaker-test] \
 **bash**
 [bg][bg] 
 [bind][bind] 
@@ -497,8 +529,7 @@
 [unset][unset]
 [until][until]
 [wait][wait]
-[while][while] 
-
+[while][while] \
 **Build tools**
 [aclocal][aclocal] 
 [as][as] 
@@ -522,16 +553,14 @@
 [lex][lex] 
 [make][make] 
 [xgettext][xgettext] 
-[yacc][yacc] 
-
+[yacc][yacc] \
 **Boot**
 [grub-install][grub-install]
 [grub-mkconfig][grub-mkconfig]
 [grub2-editenv][grub2-editenv]
 [update-grub][update-grub]
 &bull;
-[lilo][lilo]
-
+[lilo][lilo]\
 **Shell environment**
 [apropos][apropos] 
 [env][env] 
@@ -551,8 +580,7 @@ tmux
 [where][where] 
 [whereis][whereis] 
 [which][which] 
-[xargs][xargs] 
-
+[xargs][xargs] \
 **File commands**
 [chattr][chattr] 
 [chgrp][chgrp] 
@@ -594,8 +622,7 @@ tmux
 [unlink][unlink] 
 [updatedb][updatedb] 
 [whereis][whereis] 
-[which][which] 
-
+[which][which] \
 [ **Filters** ](Text)
 [**awk**](awk)
 [cat][cat]
@@ -633,8 +660,7 @@ tmux
 [tr][tr]
 [unexpand][unexpand]
 [uniq][uniq]
-[wc][wc] 
-
+[wc][wc] \
 **[Hardware settings](#hw)**
 bluetoothctl
 [insmod][insmod]
@@ -642,8 +668,7 @@ bluetoothctl
 lspci
 lsusb
 [modprobe][modprobe]
-[rmmod][rmmod] 
-
+[rmmod][rmmod] \
 **Information**
 [ausearch][ausearch]
 [bpftrace][bpftrace]
@@ -670,8 +695,7 @@ lsusb
 [tty][tty]
 [uname][uname]
 [uptime][uptime]
-[vmstat][vmstat] 
-
+[vmstat][vmstat] \
 [ **Init** ](Init)
 _SystemD_
 [hostnamectl][hostnamectl]
@@ -688,8 +712,7 @@ runlevel
 service
 telinit
 _Upstart_
-initctl
-
+initctl \
 **[Kernel](Kernel)**
 [dbus-monitor][dbus-monitor]
 [depmod][depmod]
@@ -703,8 +726,7 @@ initctl
 [modinfo][modinfo]
 [modprobe][modprobe]
 [rmmod][rmmod]
-[udevadm][udevadm] 
-
+[udevadm][udevadm] \
 [ **Mail** ](Mail)
 [biff][biff] 
 [mail][mail] 
@@ -724,8 +746,7 @@ _SMTP servers_
 [exim][exim] 
 [postfix][postfix] 
 [qmail][qmail] 
-[sendmail][sendmail] 
-
+[sendmail][sendmail] \
 **[Network](#networking)** 
 [bmon][bmon] 
 [brctl][brctl] 
@@ -774,8 +795,7 @@ _SMTP servers_
 [tshark][tshark] 
 [wget][wget] 
 [whois][whois] 
-[xinetd][xinetd] 
-
+[xinetd][xinetd] \
 **Package managers**
 [add-apt-repository][add-apt-repository] 
 [alien][alien] 
@@ -798,8 +818,7 @@ pydoc
 [yay][yay] 
 [yum][yum] 
 [yumdownloader][yumdownloader] 
-[zypper][zypper] 
-
+[zypper][zypper] \
 **[Process control](Process-control)** 
 [at][at] 
 [atq][atq] 
@@ -820,8 +839,7 @@ pydoc
 [renice][renice] 
 [strace][strace] 
 [top][top] 
-unshare
-
+unshare \
 **[Remote administration](#remote-administration)** 
 [curl][curl] 
 [ftp][ftp] 
@@ -835,8 +853,7 @@ unshare
 [telnet][telnet] 
 [vncpasswd][vncpasswd] 
 [vncviewer][vncviewer] 
-[sshfs][sshfs] 
-
+[sshfs][sshfs] \
 **[SELinux][SELinux]** 
 [chcon][chcon]
 [getenforce][getenforce]
@@ -845,8 +862,7 @@ unshare
 [semanage][semanage]
 [sestatus][sestatus]
 [setenforce][setenforce]
-[setsebool][setsebool] 
-
+[setsebool][setsebool] \
 **System administration**
 [adduser][adduser] 
 [chage][chage] 
@@ -881,12 +897,10 @@ unshare
 [w][w] 
 [wall][wall] 
 [who][who] 
-[whoami][whoami] 
-
+[whoami][whoami] \
 **Utilities**
 [git](git)
-[tig](git#tig)
-
+[tig](git#tig) \
 **X windows system**
 [cvt][cvt]
 [x][x]
