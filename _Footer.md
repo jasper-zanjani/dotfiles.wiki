@@ -432,7 +432,7 @@
 [Kali](Kali)
 [Mac OS X](OS-X)
 [WSL][WSL]
-[Yocto][Yocto] \
+[Yocto][Yocto] 
 **Archive**
 [ar][ar] 
 [bzcat][bzcat] 
@@ -458,11 +458,11 @@
 [zipgrep][zipgrep] 
 [zipinfo][zipinfo] 
 [zipnote][zipnote] 
-[zipsplit][zipsplit]  \
+[zipsplit][zipsplit]  
 **Audio**
 [alsamixer][alsamixer] 
 [amixer][amixer] 
-[speaker-test][speaker-test] \
+[speaker-test][speaker-test] 
 **bash**
 [bg][bg] 
 [bind][bind] 
@@ -529,7 +529,7 @@
 [unset][unset]
 [until][until]
 [wait][wait]
-[while][while] \
+[while][while] 
 **Build tools**
 [aclocal][aclocal] 
 [as][as] 
@@ -553,14 +553,14 @@
 [lex][lex] 
 [make][make] 
 [xgettext][xgettext] 
-[yacc][yacc] \
+[yacc][yacc] 
 **Boot**
 [grub-install][grub-install]
 [grub-mkconfig][grub-mkconfig]
 [grub2-editenv][grub2-editenv]
 [update-grub][update-grub]
 &bull;
-[lilo][lilo]\
+[lilo][lilo]
 **Shell environment**
 [apropos][apropos] 
 [env][env] 
@@ -580,7 +580,7 @@ tmux
 [where][where] 
 [whereis][whereis] 
 [which][which] 
-[xargs][xargs] \
+[xargs][xargs] 
 **File commands**
 [chattr][chattr] 
 [chgrp][chgrp] 
@@ -622,7 +622,7 @@ tmux
 [unlink][unlink] 
 [updatedb][updatedb] 
 [whereis][whereis] 
-[which][which] \
+[which][which] 
 [ **Filters** ](Text)
 [**awk**](awk)
 [cat][cat]
@@ -660,7 +660,7 @@ tmux
 [tr][tr]
 [unexpand][unexpand]
 [uniq][uniq]
-[wc][wc] \
+[wc][wc] 
 **[Hardware settings](#hw)**
 bluetoothctl
 [insmod][insmod]
@@ -668,7 +668,7 @@ bluetoothctl
 lspci
 lsusb
 [modprobe][modprobe]
-[rmmod][rmmod] \
+[rmmod][rmmod] 
 **Information**
 [ausearch][ausearch]
 [bpftrace][bpftrace]
@@ -695,7 +695,7 @@ lsusb
 [tty][tty]
 [uname][uname]
 [uptime][uptime]
-[vmstat][vmstat] \
+[vmstat][vmstat] 
 [ **Init** ](Init)
 _SystemD_
 [hostnamectl][hostnamectl]
@@ -712,7 +712,7 @@ runlevel
 service
 telinit
 _Upstart_
-initctl \
+initctl 
 **[Kernel](Kernel)**
 [dbus-monitor][dbus-monitor]
 [depmod][depmod]
@@ -726,7 +726,7 @@ initctl \
 [modinfo][modinfo]
 [modprobe][modprobe]
 [rmmod][rmmod]
-[udevadm][udevadm] \
+[udevadm][udevadm] 
 [ **Mail** ](Mail)
 [biff][biff] 
 [mail][mail] 
@@ -746,7 +746,7 @@ _SMTP servers_
 [exim][exim] 
 [postfix][postfix] 
 [qmail][qmail] 
-[sendmail][sendmail] \
+[sendmail][sendmail] 
 **[Network](#networking)** 
 [bmon][bmon] 
 [brctl][brctl] 
@@ -795,7 +795,7 @@ _SMTP servers_
 [tshark][tshark] 
 [wget][wget] 
 [whois][whois] 
-[xinetd][xinetd] \
+[xinetd][xinetd] 
 **Package managers**
 [add-apt-repository][add-apt-repository] 
 [alien][alien] 
@@ -818,7 +818,7 @@ pydoc
 [yay][yay] 
 [yum][yum] 
 [yumdownloader][yumdownloader] 
-[zypper][zypper] \
+[zypper][zypper] 
 **[Process control](Process-control)** 
 [at][at] 
 [atq][atq] 
@@ -839,7 +839,7 @@ pydoc
 [renice][renice] 
 [strace][strace] 
 [top][top] 
-unshare \
+unshare 
 **[Remote administration](#remote-administration)** 
 [curl][curl] 
 [ftp][ftp] 
@@ -853,7 +853,7 @@ unshare \
 [telnet][telnet] 
 [vncpasswd][vncpasswd] 
 [vncviewer][vncviewer] 
-[sshfs][sshfs] \
+[sshfs][sshfs] 
 **[SELinux][SELinux]** 
 [chcon][chcon]
 [getenforce][getenforce]
@@ -862,7 +862,7 @@ unshare \
 [semanage][semanage]
 [sestatus][sestatus]
 [setenforce][setenforce]
-[setsebool][setsebool] \
+[setsebool][setsebool] 
 **System administration**
 [adduser][adduser] 
 [chage][chage] 
@@ -897,10 +897,10 @@ unshare \
 [w][w] 
 [wall][wall] 
 [who][who] 
-[whoami][whoami] \
+[whoami][whoami] 
 **Utilities**
 [git](git)
-[tig](git#tig) \
+[tig](git#tig) 
 **X windows system**
 [cvt][cvt]
 [x][x]
