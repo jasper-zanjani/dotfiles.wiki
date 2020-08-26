@@ -1,3 +1,11 @@
+- Set up SSH server on WSL
+- [**Set custom resolution on a VM**](#custom-resolution)
+- [Bash scripting](#bash-scripting)
+- [Diagnosing network problems](#diagnosing-network-problems)
+- [Distros](#linux-distributions-and-desktop-environments)
+- [Samba](#samba)
+- [X forwarding](#x-forwarding)
+
 #### Custom resolution
 Specify a custom resolution in a VM <sup>[github.io](https://stafwag.github.io/blog/blog/2018/04/22/high-screen-resolution-on-a-kvm-virtual-machine-with-qxl/ 'stafwag.github.io: "High screen resolution on a KVM virtual machine with QXL")</sup>
 ```sh

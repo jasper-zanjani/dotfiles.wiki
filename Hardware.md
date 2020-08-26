@@ -1,3 +1,11 @@
+- bluetoothctl
+- [insmod][insmod]
+- [lsmod][lsmod]
+- lspci
+- lsusb
+- [modprobe][modprobe]
+- [rmmod][rmmod] 
+
 ### `bluetoothctl`
 [bluetoothctl devices]:           hw.md#bluetoothctl             '```&#10;$ bluetoothctl&#10;[bluetooth]# devices&#10;```&#10;List available devices'
 [bluetoothctl list]:              hw.md#bluetoothctl             '```&#10;$ bluetoothctl&#10;[bluetooth]# list&#10;```&#10;Display available controllers'

@@ -1,3 +1,22 @@
+[biff]: #biff '```&#10;$ biff&#10;```&#10;Turn mail notifications on or off. With no arguments, `biff` indicates the current status&#10;Robbins, Arnold. _UNIX in a Nutshell_ 4th ed (2005): 27'
+[exim]: #exim '```&#10;$ exim&#10;```&#10;'
+[mail]: #mail '```&#10;$ mail&#10;```&#10;&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 222'
+[mailmerge]: #mailmerge '```&#10;$ mailmerge&#10;```&#10;'
+[mailq]: #mailq '```&#10;$ mailq&#10;```&#10;&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 223'
+[mailx]: #mailx '```&#10;$ mailx&#10;```&#10;'
+[makemap]: #makemap '```&#10;$ makemap&#10;```&#10;Execute after making a change to the `sendmail` access database /etc/access'
+[msmtp]: #msmtp '```&#10;$ msmtp&#10;```&#10;'
+[newaliases]: #newaliases '```&#10;$ newaliases&#10;```&#10;&#10;Eckert, Jason. _Linux+ Guide to Linux Certification_. Course Technology, 2012: 602'
+[pine]: #pine '```&#10;$ pine&#10;```&#10;"Program for Internet news and email", popular MUA during the 1990s which has since been replaced by Alpine'
+[postalias]: #postalias '```&#10;$ postalias&#10;```&#10;&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 224'
+[postfix]: #postfix '```&#10;$ postfix&#10;```&#10;'
+[postqueue]: #postqueue '```&#10;postqueue&#10;```&#10;&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 224'
+[qmail]: #qmail '```&#10;$ qmail&#10;```&#10;'
+[sendmail]: #sendmail '```&#10;$ sendmail&#10;```&#10;'
+[pine]: #pine "\"Program for Internet news and email\", popular MUA during the 1990s which has since been replaced by Alpine."
+
+**[Mail](#mail)** 
+
 [MDA]: #mail 'mail delivery agent (MDA)&#10;service that downloads email from an MTA, such as procmail and fetchmail&#10;Eckert, Jason. _Linux+ Guide to Linux Certification_. Course Technology, 2012: 23'
 [MTA]: #mail 'mail transfer agent (MTA)&#10;email server, such as sendmail, postfix, smail, and qmail&#10;Eckert, Jason. _Linux+ Guide to Linux Certification_. Course Technology, 2012: 23'
 [MUA]: #mail 'mail user agent (MUA)&#10;program that allows a user to view mail, such as mutt, pine, printmail, elm, mail, Thunderbird, Evolution, and Eudora&#10;Eckert, Jason. _Linux+ Guide to Linux Certification_. Course Technology, 2012: 23'
@@ -6,21 +25,25 @@
 [MTA][MTA] 
 [MUA][MUA]
 
-[pine]: #pine "\"Program for Internet news and email\", popular MUA during the 1990s which has since been replaced by Alpine."
-[`biff`][biff] 
-[`mail`][mail] 
-[`mailmerge`][mailmerge] 
-[`mailq`][mailq] 
-[`mailx`][mailx] 
-[`makemap`][makemap] 
-[`msmtp`][msmtp] 
-[`newaliases`][newaliases] 
-[`newaliases`][newaliases] 
-[`postalias`][postalias] 
-[`postfix`][postfix] 
-[`postqueue`][postqueue] 
-[`qmail`][qmail] 
-[`sendmail`][sendmail] 
+
+- [biff][biff] 
+- [exim][exim] 
+- [mail][mail] 
+- [mailmerge][mailmerge] 
+- [mailq][mailq] 
+- [mailx][mailx] 
+- [makemap][makemap] 
+- [msmtp][msmtp] 
+- [newaliases][newaliases] 
+- [newaliases][newaliases] 
+- [postalias][postalias] 
+- [postfix][postfix] 
+- [postfix][postfix] 
+- [postqueue][postqueue] 
+- [qmail][qmail] 
+- [qmail][qmail] 
+- [sendmail][sendmail] 
+- [sendmail][sendmail] 
 
 ### `mail`
 **Mail User Agent (MUA)** which accepts interactive input using the `&` prompt
