@@ -18,6 +18,8 @@
 - [Process control](Process-control)
 - [Security](Security)
 - [System administration commands](System-administration)
-- [Text filters](Text)
 - [Tasks](Tasks)
+- [Text filters](Text)
 - [Virtualization](Virtualization)
+---
+- [IRC](irc)
