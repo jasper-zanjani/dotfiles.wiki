@@ -32,24 +32,24 @@
 [doc:git-rm]: https://git-scm.com/docs/git-rm "git rm documentation"
 [doc:git-stash]: https://git-scm.com/docs/git-stash "git stash documentation"
 
-[`add`][git-add]<sup>[?][doc:git-add]</sup>
-[`branch`][git-branch]<sup>[?][doc:git-branch]</sup>
-[`checkout`][git-checkout]<sup>[?][doc:git-checkout]</sup>
-[`cherry-pick`][git-cherry-pick]<sup>[?][doc:git-cherry-pick]</sup>
-[`clean`][git-clean]<sup>[?][doc:git-clean]</sup>
-[`config`][git-config]<sup>[?][doc:git-config]</sup>
-[`log`][git-log]<sup>[?][doc:git-log]</sup>
-[`ls-files`][git-ls-files]<sup>[?][doc:git-ls-files]</sup>
-[`mv`][git-mv]<sup>[?][doc:git-mv]</sup>
-[`push`][git-push]<sup>[?][doc:git-push]</sup>
-[`rebase`][git-rebase]<sup>[?][doc:git-rebase]</sup>
-[`remote`][git-remote]<sup>[?][doc:git-remote]</sup>
-[`reset`][git-reset]<sup>[?][doc:git-reset]</sup>
-[`revert`][git-revert]<sup>[?][doc:git-revert]</sup>
-[`rm`][git-rm]<sup>[?][doc:git-rm]</sup>
-[`stash`][git-stash]<sup>[?][doc:git-stash]</sup>
+[add][git-add] [?][doc:git-add]
+[branch][git-branch] [?][doc:git-branch]
+[checkout][git-checkout] [?][doc:git-checkout]
+[cherry-pick][git-cherry-pick] [?][doc:git-cherry-pick]
+[clean][git-clean] [?][doc:git-clean]
+[config][git-config] [?][doc:git-config]
+[log][git-log] [?][doc:git-log]
+[ls-files][git-ls-files] [?][doc:git-ls-files]
+[mv][git-mv] [?][doc:git-mv]
+[push][git-push] [?][doc:git-push]
+[rebase][git-rebase] [?][doc:git-rebase]
+[remote][git-remote] [?][doc:git-remote]
+[reset][git-reset] [?][doc:git-reset]
+[revert][git-revert] [?][doc:git-revert]
+[rm][git-rm] [?][doc:git-rm]
+[stash][git-stash] [?][doc:git-stash]
 
-##### git clean
+#### git clean
 [git clean -&#102;]: #git-clean '```&#10;$ git clean -f&#10;```&#10;Remove untracked files without confirmation'
 [git clean -&#100;]: #git-clean '```&#10;$ git clean -d $PATH&#10;```&#10;Remove untracked files from the specified directory'
 [git clean -&#105;]: #git-clean '```&#10;$ git clean -i&#10;```&#10;Remove untracked files interactively'
@@ -59,7 +59,7 @@
 
 <code>&nbsp;</code>   <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`d`][git clean -&#100;] <code>&nbsp;</code> [`f`][git clean -&#102;] <code>&nbsp;</code> <code>&nbsp;</code> [`i`][git clean -&#105;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`n`][git clean -&#110;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`x`][git clean -&#120;] <code>&nbsp;</code> <code>&nbsp;</code>  <br><code>&nbsp;</code>&nbsp;<code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`X`][git clean -&#88;] <code>&nbsp;</code> <code>&nbsp;</code> 
 
-##### git add
+#### git add
 Add file, located in `$HOME` to the git repo at `$PATH`
 ```sh
 git --git-dir=$PATH.git --work-tree=$HOME add file
@@ -73,7 +73,7 @@ Stage all modifications in work-tree, including deletions
 ```sh
 git add -u
 ```
-##### git branch
+#### git branch
 See a list of branches. 
 A "*" indicates that branch is checked out.
 ```sh
@@ -87,7 +87,7 @@ Display branches that have not been merged
 ```sh
 git branch --no-merged
 ```
-##### git checkout
+#### git checkout
 Discard unstaged uncommitted changes to file
 ```sh
 git checkout -- file
@@ -96,12 +96,12 @@ Switch to branch
 ```sh
 git checkout branch
 ```
-##### git cherry-pick
+#### git cherry-pick
 Apply a single, specific commit from another branch
 ```sh
 git cherry-pick commit
 ```
-##### git config
+#### git config
 Provides a frontend to the INI formatted config files typically found within `.git/config` (or `~/.gitconfig` when using `--global`)
 
 Set up alias "br" for `branch`
@@ -122,7 +122,7 @@ Equivalent to
 [credential]
 helper = cache
 ```
-##### git log
+#### git log
 Show commits between January 1 and January 5, 2016
 ```sh
 git log --after="2016-01-01" --before="2016-01-05"
@@ -131,7 +131,7 @@ See commits that are on {branch} but not on {master}
 ```sh
 git log master..branch
 ```
-##### git ls-files
+#### git ls-files
 Show tracked files
 ```sh
 git ls-files
@@ -144,22 +144,34 @@ Show tracked files that have been deleted
 ```sh
 git ls-files --deleted
 ```
-##### git mv
+#### git mv
 Move or rename a tracked file
 ```sh
 git mv file
 ```
-##### git push
+#### git push
 Transfer data from local branch {master} to remote {origin}
 ```sh
 git push -u origin master
 ```
-##### git rebase
+#### git rebase
+To add changes to a commit that is not the most recent, a rebase is necessary. 
+First [stash](#stash) the changes to be added, then initiate a rebase and mark the commit to be edited with `edit` or `e`. 
+Leave the other commits alone, save, and drop back to the stash. 
+Pop the stash (`git stash pop`), which will apply the changes stored in the most recent stash. 
+Now you can stage the changes and commit:
+```sh
+git commit --amend --no-edit
+```
+Finally, continue the rebase, rewriting the rest of the commits against the new one.
+```sh
+git rebase --continue
+```
 Combine branches by replaying the changes made on one branch to another
 ```sh
 git rebase
 ```
-##### git remote
+#### git remote
 Manage repositories whose branches you track
 ```sh
 git remote
@@ -176,7 +188,7 @@ Set url for existing repo
 ```sh
 git remote set-url $URL $REPO
 ```
-##### git reset
+#### git reset
 Undo unstaged changes since last commit
 ```sh
 git reset --hard
@@ -185,17 +197,17 @@ Reset master to state before last commit
 ```sh
 git reset --hard HEAD~
 ```
-##### git revert
+#### git revert
 Remove (committed) changes in {commit}
 ```sh
 git revert commit
 ```
-##### git rm
+#### git rm
 Remove tracked file from repo
 ```sh
 git rm file
 ```
-##### git stash
+#### git stash
 Stash changes to work-tree
 ```bash
 git stash
@@ -212,7 +224,7 @@ Apply changes in stash `$STASH`
 ```bash
 git stash apply stash@$STASH
 ```
-##### Rebasing
+#### Rebasing
 Rebase changes committed to `branch` onto <master>
 ```sh
 git checkout $BRANCH
@@ -239,7 +251,7 @@ In order to disable this, adjust the setting
 ```bash
 git config core.autocrlf false
 ```
-##### Squashing
+#### Squashing
 Sometimes many commits are made to resolve a single issue. These should be "squashed". To squash the last 4 commits:
 ```bash
 git rebase -i HEAD~4
@@ -253,14 +265,6 @@ To add changes to the most recent commit, stage changes as normal (including rem
 ```git
 git add README.md
 git commit --amend 
-```
-To add changes to a commit that is not the most recent, a rebase is necessary. First [stash](#stash) the changes to be added, then initiate a rebase and mark the commit to be edited with `edit` or `e`. Leave the other commits alone, save, and drop back to the stash. Pop the stash (`git stash pop`), which will apply the changes stored in the most recent stash. Now you can stage the changes and commit:
-```sh
-git commit --amend --no-edit
-```
-Finally, continue the rebase, rewriting the rest of the commits against the new one.
-```sh
-git rebase --continue
 ```
 To split up `$COMMIT`
 ```sh
