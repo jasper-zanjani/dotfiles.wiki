@@ -11,6 +11,7 @@
 [modprobe]: #modprobe '```&#10;$ modprobe&#10;```&#10;Insert modules, like `insmod`. In fact, `modprobe` is a wrapper around `insmod` which provides additional functionality.&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 18'
 [rmmod]: #rmmod '```&#10;$ rmmod&#10;```&#10;Remove modules from the running kernel.&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 16'
 [udevadm]: #udevadm '```&#10;$ udevadm&#10;```&#10;Load new rules into kernel memory, or verify they have taken effect, after changing a udev rule.&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 181'
+[sysctl]: #sysctl "View and configure kernel parameters at runtime"
 
 - [dbus-monitor][dbus-monitor]
 - [depmod][depmod]
@@ -24,6 +25,7 @@
 - [modinfo][modinfo]
 - [modprobe][modprobe]
 - [rmmod][rmmod]
+- [sysctl](#sysctl)
 - [udevadm][udevadm] 
 
 #### Syscalls
@@ -124,6 +126,9 @@ Display currently loaded modules. Output in three columns:
 <code>&nbsp;</code> [`a`][rmmod -&#97;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`s`][rmmod -&#115;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`w`][rmmod -&#119;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> 
 
 #### `sysctl`
+Also see 
+- [Change IPv6 settings](Network#sysctl)
+
 View and configure kernel parameters at runtime
 
 Display current hostname as known to the kernel

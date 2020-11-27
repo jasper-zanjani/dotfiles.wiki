@@ -39,6 +39,7 @@
 [ssh-keygen]: #ssh-keygen '```&#10;ssh-keygen&#10;```&#10;&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 267'
 [ssh-keyscan]: #ssh-keyscan '```&#10;ssh-keyscan&#10;```&#10;'
 [stty]: #stty '```&#10;$ stty&#10;```&#10;'
+[sysctl]: #sysctl "View and configure kernel parameters at runtime"
 [tcpdump]: #tcpdump '```&#10;$ tcpdump&#10;```&#10;Inspect IP packets (Wireshark is a GUI-based alternative)&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 282'
 [tracepath]: #tracepath '```&#10;tracepath&#10;```&#10;Similar to `traceroute`, but with fewer options and no requirement for superuser privileges&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 287'
 [tracepath6]: #tracepath6 '```&#10;tracepath6&#10;```&#10;&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 246'
@@ -88,6 +89,7 @@
 - [ssh-keygen][ssh-keygen] 
 - [ssh-keyscan][ssh-keyscan] 
 - [stty][stty] 
+- [sysctl][sysctl]
 - [tcpdump][tcpdump] 
 - [tracepath][tracepath] 
 - [tracepath6][tracepath6] 
@@ -681,6 +683,18 @@ Display active TCP connections
 ss -tp
 ss --tcp --processes
 ```
+### `sysctl`
+Disable IPv6 networking ([source](https://www.techrepublic.com/article/how-to-disable-ipv6-on-linux/))
+```sh
+sysctl -w net.ipv6.conf.all.disable_ipv6=1
+sysctl -w net.ipv6.conf.default.disable_ipv6=1
+```
+Re-enable IPv6 networking
+```sh
+sysctl -w net.ipv6.conf.all.disable_ipv6=0
+sysctl -w net.ipv6.conf.default.disable_ipv6=0
+```
+
 ### `tcpdump`
 Inspect actual IP packets
 
