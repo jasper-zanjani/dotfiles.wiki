@@ -10,6 +10,7 @@
 - [Configs](Configs)
 - [Diagnostic commands](Diagnostic)
 - [Disk commands](Disk)
+- [Distros](Distros)
 - [Environment commands](Environment)
 - [File commands](File)
 - [Hardware commands](Hardware)
