@@ -1,7 +1,6 @@
-[ufw]: ufw 'Ubuntu firewall frontend'
-
 - [**git**](git)
-
+- [**docker**](Docker)
+---
 - [Archive commands](Archive)
 - [Audio commands](Audio)
 - [Boot commands](Boot)
@@ -11,6 +10,12 @@
 - [Diagnostic commands](Diagnostic)
 - [Disk commands](Disk)
 - [Distros](Distros)
+  - [RHEL](Distros#rhel)
+  - [CentOS](Distros#centos)
+  - [Fedora](Distros#fedora)
+  - [SUSE](Distros#suse)
+  - [Ubuntu](Distros#ubuntu)
+  - [WSL](WSL)
 - [Environment commands](Environment)
 - [File commands](File)
 - [Hardware commands](Hardware)
@@ -18,7 +23,6 @@
 - [Kernel commands](Kernel) and [syscalls](Kernel#syscalls)
 - [Mail commands](Mail)
 - [Networking commands](Network)
-  - [ufw][ufw]
 - [Process control](Process-control)
 - [Security](Security)
 - [System administration commands](System-administration)

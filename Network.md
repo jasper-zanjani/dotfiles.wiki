@@ -83,11 +83,6 @@
 - [route][route] 
 - [sftp][sftp] 
 - [ss][ss] 
-- [ssh][ssh] 
-- [ssh-add][ssh-add] 
-- [ssh-agent][ssh-agent] 
-- [ssh-keygen][ssh-keygen] 
-- [ssh-keyscan][ssh-keyscan] 
 - [stty][stty] 
 - [sysctl][sysctl]
 - [tcpdump][tcpdump] 
@@ -684,7 +679,7 @@ ss -tp
 ss --tcp --processes
 ```
 ### `sysctl`
-Disable IPv6 networking ([source](https://www.techrepublic.com/article/how-to-disable-ipv6-on-linux/))
+[Disable](https://www.techrepublic.com/article/how-to-disable-ipv6-on-linux/)
 ```sh
 sysctl -w net.ipv6.conf.all.disable_ipv6=1
 sysctl -w net.ipv6.conf.default.disable_ipv6=1
@@ -720,3 +715,10 @@ tcpdump -s
 <code>&nbsp;</code>   <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`f`][traceroute -&#102;] <code>&nbsp;</code> <code>&nbsp;</code> [`i`][traceroute -&#105;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`n`][traceroute -&#110;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`s`][traceroute -&#115;] [`t`][traceroute -&#116;] <code>&nbsp;</code> [`v`][traceroute -&#118;] [`w`][traceroute -&#119;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code>  <br><code>&nbsp;</code>&nbsp;<code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`T`][traceroute -&#84;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> 
 
 
+### ufw
+Allow traffic associated with SSH, HTTP, and HTTP
+```sh
+ufw allow ssh
+ufw allow http
+ufw allow htts
+```

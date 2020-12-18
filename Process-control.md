@@ -40,20 +40,23 @@
 [top][top] 
 unshare
 
+A **process** consists of an address space and a set of data structures within the kernel. An **address space** consists of a set of pages in memory allocated to the process. (ULSAH: 90)
 
-- every process has a parent; a process can **spawn** children
+A **thread** is an execution context within a process. (ULSAH: 91)
+
+
 - a process runs in its own **user address space**, a protected space which can't be disturbed by other users
 - all processes on a Linux system are child processes of a common parent: the `init` process which is executed by the kernel at boot time (PID 1)
 - every Linux process inherits the environment (PATH variable, etc) and other attributes of its parent process
 
-Process creation:
+Every process has a parent; a process can **spawn** children in a process that is actually made of two separate system calls.
 1. `FORK` copy process invoking it as `fork()`
 2. `EXEC` parent then overwrites this copy with the program that has to be executed which replaces or **overlays** the text and data areas as `exec()` system call
 3. `WAIT` parent waits for `SIGTERM` signal which the child will send upon completion `wait()` system call
 
-1. **`TEXT SEGMENT`**: executable code
-2. **`DATA SEGMENT`**: variables and arrays the program uses during execution
-3. **`USER SEGMENT`**: process attributes
+4. **`TEXT SEGMENT`**: executable code
+5. **`DATA SEGMENT`**: variables and arrays the program uses during execution
+6. **`USER SEGMENT`**: process attributes
   - process ID (PID)
   - real user ID of user who created it (stored in /etc/passwd)
   - real group ID
@@ -101,4 +104,3 @@ Run a program in a namespace **unshared** from its parent process. [<sup>ref</su
 ```sh
 sudo unshare --fork --pid --mount-proc zsh
 ```
-

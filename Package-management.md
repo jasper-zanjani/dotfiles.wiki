@@ -1,50 +1,31 @@
-[add-apt-repository]: #add-apt-repository '```&#10;$ add-apt-repository&#10;```&#10;'
-[alien]: #alien '```&#10;$ alien&#10;```&#10;Convert between or install package types native to other distributions, including Red Hat .rpm, Stampede .slp, Slackware .tgz, and generic .tar.gz files.&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 52'
-[apt]: #apt '```&#10;$ apt&#10;```&#10;'
-[apt-cache]: #apt-cache '```&#10;$ apt-cache&#10;```&#10;Display package information regarding the package cache&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 81'
-[apt-get]: #apt-get '```&#10;$ apt-get&#10;```&#10;Part of the Advanced Package Tool (APT) management system.&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 50'
-[apt-key]: #apt-key '```&#10;$ apt-key&#10;```&#10;Manage the list of keys used by apt for authentication.'
-[brew]: #brew '```&#10;$ brew&#10;```&#10;'
-[dnf]: #dnf '```&#10;$ dnf&#10;```&#10;Package manager for Red Hat systems that supercedes `yum`&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 86'
-[dpkg]: #dpkg '```&#10;$ dpkg&#10;```&#10;Manage local Debian packages&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 39'
-[dpkg-reconfigure]: #dpkg-reconfigure '```&#10;$ dpkg-reconfigure&#10;```&#10;Run the configuration script that is typically installed as part of the installation process.&#10;Rothwell, William. _CompTIA Linux+/LPIC-1 Portable Command guide_.: 39'
-[dselect]: #dselect '```&#10;$ dselect&#10;```&#10;Interactive, menu-driven frontend tool for `dpkg`, usually invoked without parameters. It allows you to interactively manage packages by selecting them for installation, removal, configuration, etc.&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 51'
-[galliumos-repodist]: #galliumos-repodist '```&#10;$ galliumos-repodist&#10;```&#10;Display all available GalliumOS repository distributions, along with their current configuration status for your machine.'
-[gem]: #gem '```&#10;$ gem&#10;```&#10;'
-[pacman]: #pacman '```&#10;$ pacman&#10;```&#10;'
-[pip]: #pip '```&#10;$ pip&#10;```&#10;'
-[rpm]: #rpm '```&#10;$ rpm&#10;```&#10;Install, upgrade, and remove .rpm packages&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 78'
-[snap]: #snap '```&#10;snap&#10;```&#10;'
-[yay]: #yay '```&#10;$ yay&#10;```&#10;'
-[yum]: #yum '```&#10;$ yum&#10;```&#10;Package manager for Red Hat systems&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 83'
-[yumdownloader]: #yumdownloader '```&#10;$ yumdownloader&#10;```&#10;Download software packages without installing them&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 84'
-[zypper]: #zypper '```&#10;$ zypper&#10;```&#10;Package manager for SUSE with a syntax similar to that of `yum`&#10;Rothwell, William. _CompTIA Linux+ Portable Command Guide_.: 86'
+- [add-apt-repository](#add-apt-repository)
+- [alien](#alien)
+- [apt](#apt)
+- [apt-cache](#apt-cache)
+- [apt-key](#apt-key)
+- [add-apt-repository](#add-apt-repository-1)
+- [apt-key](#apt-key-1)
+- [dnf](#dnf)
+- [dpkg](#dpkg)
+- [dpkg-reconfigure](#dpkg-reconfigure)
+- [galliumos-repodist](#galliumos-repodist)
+- [gem](#gem)
+- [pacman](#pacman)
+- [pip](#pip)
+- [pydoc](#pydoc)
+- [rpm](#rpm)
+- [snap](#snap)
+- [yay](#yay)
+- [yum](#yum)
 
-- [add-apt-repository][add-apt-repository] 
-- [alien][alien] 
-- [apt][apt] 
-- [apt-cache][apt-cache] 
-- [apt-get][apt-get] 
-- [apt-key][apt-key]
-- [brew][brew] 
-- [dnf][dnf] 
-- [dpkg][dpkg] 
-- [dpkg-reconfigure][dpkg-reconfigure] 
-- [dselect][dselect] 
-- [galliumos-repodist][galliumos-repodist]
-- [gem][gem] 
-- [pacman][pacman] 
-- [pip][pip] 
-- pydoc
-- [rpm][rpm] 
-- [snap][snap] 
-- [yay][yay] 
-- [yum][yum] 
-- [yumdownloader][yumdownloader] 
-- [zypper][zypper] 
+### add-apt-repository
+[Add](https://medium.com/faun/docker-running-seamlessly-in-windows-subsystem-linux-6ef8412377aa) Docker repos
+```sh
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+```
 
-
-### `alien`
+### alien
 <!-- `alien` options -->
 [alien -&#105;]:                #alien                         '```&#10;$ alien -&#105;&#10;```&#10;Automatically install the output package and remove the converted package file'
 [alien -&#114;]:                #alien                         '```&#10;$ alien -&#114;&#10;```&#10;Convert package to RPM format'
@@ -52,7 +33,7 @@
 
 [`i`][alien -&#105;] [`r`][alien -&#114;] [`t`][alien -&#116;]  
 
-### `apt`
+### apt
 <!-- `apt` commands -->
 [apt dist-upgrade]:             #apt                 '```&#10;$ apt dist-upgrade&#10;```&#10;Upgrade distribution'
 [apt install]:                  #apt                 '```&#10;$ apt install $PACKAGE&#10;```&#10;Install `$PACKAGE`'
@@ -64,7 +45,7 @@
 
 [`dist-upgrade`][apt dist-upgrade] [`install`][apt install] [`list`][apt list] [`remove`][apt remove] [`update`][apt update] [`upgrade`][apt upgrade] 
 
-### `apt-cache`
+### apt-cache
 
 <!-- `apt-cache` commands -->
 [apt-cache dump]:               #apt-cache           '```&#10;$ apt-cache dump&#10;```&#10;Display basic information about each available package and its dependencies'
@@ -81,34 +62,36 @@
 Display package information regarding package cache
 
 ### apt-key
-Add key specified by apt in error message <sup>[itsfoss.com](https://itsfoss.com/solve-gpg-error-signatures-verified-ubuntu/ "How to fix \"The following signatures couldn't be verified\" error in Ubuntu")</sup>
+[Add](https://itsfoss.com/solve-gpg-error-signatures-verified-ubuntu/ "How to fix \"The following signatures couldn't be verified\" error in Ubuntu") key specified by apt in error message
 sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 68980A0EA10B4DE8
-### `add-apt-repository`
-Add a repository
+### add-apt-repository
+[Add](https://medium.com/faun/docker-running-seamlessly-in-windows-subsystem-linux-6ef8412377aa) Docker repository
 ```sh
-add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+```
+```sh
 add-apt-repository "deb http://security.ubuntu.com/ubuntu trusty-security main universe"
 ```
-Convert Ubuntu to Regolith Linux [<sup>LPM 231</sup>][LPM 231 Regolith Linux]
+[Convert][LPM 231 Regolith Linux] Ubuntu to Regolith Linux 
 ```sh
 add-apt-repository -y ppa:kgilmer/regolith-stable
 apt updatelib
 apt install regolith-desktop
 ```
-### `apt-key`
+### apt-key
 Add a public GPG key to keyring
 ```sh
 # Google Cloud SDK
 curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
 
-# Docker
+# https://medium.com/faun/docker-running-seamlessly-in-windows-subsystem-linux-6ef8412377aa
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 ```
 Install key from Mono
 ```sh
 apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
 ```
-### `dnf`
+### dnf
 View all `dnf` commands
 ```sh
 dnf history
@@ -129,7 +112,7 @@ Install a package group, including optional packages [<sup>ref</sup>][https://do
 ```sh
 dnf group install --with-optional virtualization
 ```
-### `dpkg`
+### dpkg
 <!-- `dpkg` options -->
 [dpkg -&#67;]:                  #dpkg                          '```&#10;$ dpkg -C&#10;$ dpkg --audit&#10;```&#10;Check for broken packages'
 [dpkg -&#69;]:                  #dpkg                          '```&#10;$ dpkg -E&#10;```&#10;Do not overwrite a previously installed package of the same version&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 47'
@@ -152,7 +135,7 @@ dnf group install --with-optional virtualization
 <code>&nbsp;</code>  <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`i`][dpkg -&#105;] <code>&nbsp;</code> <code>&nbsp;</code> [`l`][dpkg -&#108;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`p`][dpkg -&#112;] <code>&nbsp;</code> [`r`][dpkg -&#114;] [`s`][dpkg -&#115;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code>  <br><code>&nbsp;</code>&nbsp;<code>&nbsp;</code> <code>&nbsp;</code> [`C`][dpkg -&#67;] <code>&nbsp;</code> [`E`][dpkg -&#69;] <code>&nbsp;</code> [`G`][dpkg -&#71;] <code>&nbsp;</code> [`I`][dpkg -&#73;] <code>&nbsp;</code> <code>&nbsp;</code> [`L`][dpkg -&#76;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`P`][dpkg -&#80;] <code>&nbsp;</code> [`R`][dpkg -&#82;] [`S`][dpkg -&#83;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code>  <br> [`configure`][dpkg --configure] [`get-selections`][dpkg --get-selections] [`print-avail`][dpkg --print-avail] [`unpack`][dpkg --unpack]
 
 
-### `dpkg-reconfigure`
+### dpkg-reconfigure
 Run a package's configuration script after it has already been installed.
 
 Change the time zone on a Debian based system using package-based tools
@@ -167,7 +150,7 @@ sudo galliumos-repodist --enable testing
 sudo galliumos-update
 
 
-### `gem`
+### gem
 Install a Ruby `$PACKAGE`
 ```sh
 gem install $PACKAGE
@@ -184,7 +167,7 @@ Update `$PACKAGE`
 ```sh
 gem update package
 ```
-### `pacman`
+### pacman
 Option  | POSIX option            | Effect
 :---    | :---                    | :---
 `Q`     | `--query`               | list all installed packages
@@ -307,7 +290,7 @@ Get number of total installed packages
 ```sh
 pacman -Q | wc -l
 ```
-### `pip`
+### pip
 Display installed packages
 ```sh
 pip list
@@ -316,12 +299,12 @@ Display information about {package}
 ```sh
 pip show package
 ```
-### `pydoc`
+### pydoc
 Display all installed Python modules
 ```sh
 pydoc modules
 ```
-### `rpm`
+### rpm
 
 <!-- `rpm` options -->
 [rpm -&#97;]:                   #rpm                           '```&#10;$ rpm -a&#10;$ rpm --all&#10;```&#10;In query mode, display a list of all packages installed on the system&#10;Haeder, Adam. _LPI Linux Certification in a Nutshell_. 2010.: 55'
@@ -366,7 +349,7 @@ Display version of Fedora
 ```sh
 rpm -E %fedora
 ```
-### `snap`
+### snap
 [snap disable]:                       #snap                          '```&#10;$ snap disable $SNAP&#10;```&#10;Disable snap'
 [snap enable]:                        #snap                          '```&#10;$ snap enable $SNAP&#10;```&#10;Enable disabled snap'
 [snap info]:                          #snap                          '```&#10;$ snap info $SNAP&#10;```&#10;Display information about `$SNAP`'
@@ -383,7 +366,7 @@ rpm -E %fedora
 [`refresh`][snap refresh] 
 [`remove`][snap remove] 
 
-### `yay`
+### yay
 [yay -&#81;]: #yay '```&#10;$ yay -Q&#10;$ yay --query&#10;```&#10;'
 [yay -&#117;]: #yay '```&#10;$ yay -u&#10;$ yay --upgrades&#10;```&#10;'
 [yay -&#83;]: #yay '```&#10;$ yay -S&#10;$ yay --sync&#10;```&#10;'
@@ -396,7 +379,7 @@ rpm -E %fedora
 
 <code>&nbsp;</code>   <code>&nbsp;</code> <code>&nbsp;</code> [`c`][yay -&#99;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`i`][yay -&#105;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`s`][yay -&#115;] <code>&nbsp;</code> [`u`][yay -&#117;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`y`][yay -&#121;] <code>&nbsp;</code>  <br><code>&nbsp;</code>&nbsp;<code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> [`P`][yay -&#80;] [`Q`][yay -&#81;] <code>&nbsp;</code> [`S`][yay -&#83;] <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> <code>&nbsp;</code> 
 
-### `yum`
+### yum
 [yum -&#121;]: #yum '```&#10;$ yum -y&#10;$ yum --assumeyes&#10;```&#10;Respond to any prompt with "yes" automatically'
 [yum -&#120;]: #yum '```&#10;$ yum -x&#10;$ yum --exclude&#10;```&#10;Exclude specific packages from updates'
 
@@ -437,5 +420,3 @@ rpm -E %fedora
 [`search`][yum search] 
 [`shell`][yum shell] 
 [`update`][yum update] 
-
-
